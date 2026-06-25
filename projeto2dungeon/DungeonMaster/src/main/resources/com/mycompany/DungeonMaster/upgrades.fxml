@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mycompany.DungeonMaster.controller.ShopController"
+      alignment="CENTER" spacing="18" prefWidth="640" prefHeight="480"
+      style="-fx-background-color: #0d0d1a;">
+    <padding><Insets top="40" bottom="40" left="80" right="80"/></padding>
+
+    <Label text="🛒  UPGRADES"
+           style="-fx-text-fill: #FFD700; -fx-font-size: 28; -fx-font-weight: bold;"/>
+    <Label fx:id="lblPontos" text="Pontos disponíveis: 0"
+           style="-fx-text-fill: #CCCCCC; -fx-font-size: 15;"/>
+    <Label fx:id="lblFeedback" text=""
+           style="-fx-text-fill: #88FF88; -fx-font-size: 13; -fx-font-style: italic;"/>
+
+    <VBox spacing="12" alignment="CENTER">
+
+        <HBox alignment="CENTER_LEFT" spacing="16"
+              style="-fx-background-color: #1a2a1a; -fx-padding: 14;
+                     -fx-border-color: #448844; -fx-border-width: 1;
+                     -fx-border-radius: 8; -fx-background-radius: 8;">
+            <Label text="❤  +20 HP máximo" prefWidth="260"
+                   style="-fx-text-fill: white; -fx-font-size: 14;"/>
+            <Label text="Custo: 1 ponto"
+                   style="-fx-text-fill: #AAAAAA; -fx-font-size: 12;"/>
+            <Button text="Comprar" onAction="#upgradeVida" prefWidth="90"
+                    style="-fx-background-color: #224422; -fx-text-fill: #88FF88;
+                           -fx-border-color: #44AA44; -fx-border-radius: 4; -fx-background-radius: 4;"/>
+        </HBox>
+
+        <HBox alignment="CENTER_LEFT" spacing="16"
+              style="-fx-background-color: #2a1010; -fx-padding: 14;
+                     -fx-border-color: #882222; -fx-border-width: 1;
+                     -fx-border-radius: 8; -fx-background-radius: 8;">
+            <Label text="⚔  +3 Dano base (skills ataque)" prefWidth="260"
+                   style="-fx-text-fill: white; -fx-font-size: 14;"/>
+            <Label text="Custo: 1 ponto"
+                   style="-fx-text-fill: #AAAAAA; -fx-font-size: 12;"/>
+            <Button text="Comprar" onAction="#upgradeDano" prefWidth="90"
+                    style="-fx-background-color: #441111; -fx-text-fill: #FF8888;
+                           -fx-border-color: #AA4444; -fx-border-radius: 4; -fx-background-radius: 4;"/>
+        </HBox>
+
+        <HBox alignment="CENTER_LEFT" spacing="16"
+              style="-fx-background-color: #1a1a2a; -fx-padding: 14;
+                     -fx-border-color: #444488; -fx-border-width: 1;
+                     -fx-border-radius: 8; -fx-background-radius: 8;">
+            <Label text="🪙  +1 Poder de moeda (todas skills)" prefWidth="260"
+                   style="-fx-text-fill: white; -fx-font-size: 14;"/>
+            <Label text="Custo: 1 ponto"
+                   style="-fx-text-fill: #AAAAAA; -fx-font-size: 12;"/>
+            <Button text="Comprar" onAction="#upgradeClash" prefWidth="90"
+                    style="-fx-background-color: #111133; -fx-text-fill: #8888FF;
+                           -fx-border-color: #4444AA; -fx-border-radius: 4; -fx-background-radius: 4;"/>
+        </HBox>
+
+    </VBox>
+
+    <Button text="← VOLTAR" onAction="#voltar" prefWidth="160" prefHeight="36"
+            style="-fx-background-color: #2a0a0a; -fx-text-fill: #CC4444; -fx-font-size: 13;
+                   -fx-border-color: #882222; -fx-border-width: 1;
+                   -fx-border-radius: 5; -fx-background-radius: 5;"/>
+</VBox>
