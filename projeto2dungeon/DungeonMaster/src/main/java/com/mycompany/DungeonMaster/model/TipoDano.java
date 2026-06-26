@@ -6,12 +6,8 @@ package com.mycompany.DungeonMaster.model;
 
 /**
  *
- * @author jaeau
+ * @author aluno
  */
-public enum Skilltype {
-    ATTACK,
-    DEFENSE,
-    EVADE
-
+public enum TipoDano {
     
 }

@@ -4,10 +4,12 @@
  */
 package com.mycompany.DungeonMaster.model;
 
-
-public enum DanoTipo {
-    Corte,
-    Perfuracao,
-    Concussao,
-    Defesa
+/**
+ *
+ * @author aluno
+ */
+public enum TipoSkill {
+    ataque,
+    defesa,
+    
 }
